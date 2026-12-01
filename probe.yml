@@ -1,0 +1,25 @@
+name: 备采集器-境外联通探测
+
+# 用途：验证 GitHub Actions 的境外机器能不能拉到国内数据源。
+# 用法：把整个 备采集器 目录作为一个仓库推上去，进 Actions 页面手动点 Run workflow。
+# 失败时 workflow 会红叉，日志里会写明是哪个源不行。
+
+on:
+  # 只做手动验证用；真正的定时采集在 collect.yml
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 安装 Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: 运行环境探测
+        run: node probe.js
