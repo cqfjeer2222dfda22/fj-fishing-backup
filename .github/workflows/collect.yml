@@ -1,0 +1,46 @@
+name: 备采集器-定时采集
+
+# 真正的备用数据源：每 30 分钟采一次，把 data/ 目录的 jsonl 历史直接 commit 回仓库。
+# 仓库保持 Public 即可永久免费（公开仓库 Actions 分钟数不限；每天有 commit 也不会被 60 天停用规则停掉）。
+# 水文/气象数据都是公开的政府与 Open-Meteo 数据，明文存放即可。
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/30 * * * *'
+
+permissions:
+  contents: write
+
+# 同一时间只允许一轮采集，避免 GitHub 高峰延迟造成并发写冲突
+concurrency:
+  group: backup-collector
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 安装 Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: 采集并追加历史
+        run: node collector.js
+
+      - name: 保存历史到仓库
+        run: |
+          git config user.name "backup-collector"
+          git config user.email "backup-collector@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "本轮无变化，不提交"
+          else
+            git commit -m "backup data $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push
+          fi
