@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "runs": 1,
+  "waterLines": 14,
+  "weatherLines": 38,
+  "lastRun": "2026-12-01 10:36:38",
+  "lastRunMs": 1796092598560,
+  "thisRun": {
+    "waterLines": 14,
+    "weatherLines": 38,
+    "districts": 38,
+    "stations": 14
+  },
+  "errors": [
+    "河流站:fetch failed",
+    "主要河道:fetch failed",
+    "水库:fetch failed"
+  ],
+  "firstRun": "2026-12-01 10:36:38"
+}
