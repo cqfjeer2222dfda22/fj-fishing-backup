@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "runs": 211,
-  "waterLines": 2808,
-  "weatherLines": 7714,
-  "lastRun": "2026-12-20 14:01:37",
-  "lastRunMs": 1797746497245,
+  "runs": 212,
+  "waterLines": 2822,
+  "weatherLines": 7752,
+  "lastRun": "2026-12-20 15:27:16",
+  "lastRunMs": 1797751636161,
   "thisRun": {
-    "waterLines": 0,
+    "waterLines": 14,
     "weatherLines": 38,
     "districts": 38,
     "stations": 14
