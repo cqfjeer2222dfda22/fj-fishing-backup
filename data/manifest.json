@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "runs": 225,
-  "waterLines": 2987,
-  "weatherLines": 8208,
-  "lastRun": "2026-12-21 12:24:50",
-  "lastRunMs": 1797827090997,
+  "runs": 226,
+  "waterLines": 3001,
+  "weatherLines": 8246,
+  "lastRun": "2026-12-21 13:27:40",
+  "lastRunMs": 1797830860670,
   "thisRun": {
     "waterLines": 14,
     "weatherLines": 38,
