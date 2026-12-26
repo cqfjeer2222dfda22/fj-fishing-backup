@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26 18:06:21",
+  "generatedAt": "2026-12-26 18:58:57",
   "date": "2026-12-26",
   "source": "备用采集器 backup-collector v1.0",
   "districts": [
@@ -7,647 +7,647 @@
       "name": "渝中区",
       "group": "市区",
       "current": {
-        "msl": 1033.2,
-        "temp": 9.5,
-        "feels": 7.5,
-        "rh": 65,
-        "wind": 2.7,
-        "dir": 20,
+        "msl": 1033.8,
+        "temp": 8.9,
+        "feels": 6.8,
+        "rh": 69,
+        "wind": 3.7,
+        "dir": 43,
         "code": 2,
         "precip": 0,
-        "cloud": 55,
-        "time": "2026-12-26T18:00"
+        "cloud": 68,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "大渡口区",
       "group": "市区",
       "current": {
-        "msl": 1033.3,
-        "temp": 9.7,
-        "feels": 7.4,
-        "rh": 63,
-        "wind": 4.1,
-        "dir": 61,
-        "code": 1,
+        "msl": 1033.8,
+        "temp": 9,
+        "feels": 6.9,
+        "rh": 67,
+        "wind": 3.6,
+        "dir": 30,
+        "code": 2,
         "precip": 0,
-        "cloud": 46,
-        "time": "2026-12-26T18:00"
+        "cloud": 54,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "江北区",
       "group": "市区",
       "current": {
-        "msl": 1033.2,
-        "temp": 9.4,
-        "feels": 7.4,
-        "rh": 65,
-        "wind": 2.7,
-        "dir": 20,
+        "msl": 1033.8,
+        "temp": 8.8,
+        "feels": 6.7,
+        "rh": 69,
+        "wind": 3.7,
+        "dir": 43,
         "code": 2,
         "precip": 0,
-        "cloud": 55,
-        "time": "2026-12-26T18:00"
+        "cloud": 68,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "沙坪坝区",
       "group": "市区",
       "current": {
-        "msl": 1033.4,
-        "temp": 9.1,
-        "feels": 7.1,
-        "rh": 66,
-        "wind": 3.1,
-        "dir": 77,
-        "code": 1,
+        "msl": 1033.9,
+        "temp": 8.7,
+        "feels": 6.6,
+        "rh": 68,
+        "wind": 2.7,
+        "dir": 48,
+        "code": 2,
         "precip": 0,
-        "cloud": 43,
-        "time": "2026-12-26T18:00"
+        "cloud": 60,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "九龙坡区",
       "group": "市区",
       "current": {
-        "msl": 1033.2,
-        "temp": 9.9,
-        "feels": 7.9,
-        "rh": 64,
-        "wind": 2.5,
-        "dir": 360,
-        "code": 3,
+        "msl": 1033.7,
+        "temp": 9.2,
+        "feels": 7.2,
+        "rh": 69,
+        "wind": 3.6,
+        "dir": 18,
+        "code": 2,
         "precip": 0,
-        "cloud": 82,
-        "time": "2026-12-26T18:00"
+        "cloud": 64,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "南岸区",
       "group": "市区",
       "current": {
-        "msl": 1033.1,
-        "temp": 8.9,
-        "feels": 6.6,
-        "rh": 64,
-        "wind": 4,
-        "dir": 51,
-        "code": 3,
+        "msl": 1033.7,
+        "temp": 7.9,
+        "feels": 5.7,
+        "rh": 68,
+        "wind": 3.8,
+        "dir": 59,
+        "code": 2,
         "precip": 0,
-        "cloud": 90,
-        "time": "2026-12-26T18:00"
+        "cloud": 65,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "北碚区",
       "group": "市区",
       "current": {
-        "msl": 1033.2,
-        "temp": 9.2,
-        "feels": 7,
-        "rh": 64,
-        "wind": 3.3,
-        "dir": 131,
+        "msl": 1033.9,
+        "temp": 8.4,
+        "feels": 6.5,
+        "rh": 72,
+        "wind": 2.7,
+        "dir": 143,
         "code": 0,
         "precip": 0,
-        "cloud": 12,
-        "time": "2026-12-26T18:00"
+        "cloud": 6,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "渝北区",
       "group": "市区",
       "current": {
-        "msl": 1033.4,
-        "temp": 8.1,
-        "feels": 5.8,
-        "rh": 69,
-        "wind": 4.5,
-        "dir": 143,
+        "msl": 1034,
+        "temp": 7.4,
+        "feels": 5.3,
+        "rh": 72,
+        "wind": 2.6,
+        "dir": 106,
         "code": 2,
         "precip": 0,
-        "cloud": 78,
-        "time": "2026-12-26T18:00"
+        "cloud": 79,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "巴南区",
       "group": "市区",
       "current": {
-        "msl": 1033.1,
-        "temp": 10.1,
-        "feels": 8.2,
-        "rh": 58,
-        "wind": 1.2,
-        "dir": 27,
-        "code": 3,
+        "msl": 1033.7,
+        "temp": 9.3,
+        "feels": 7.2,
+        "rh": 65,
+        "wind": 3.2,
+        "dir": 38,
+        "code": 2,
         "precip": 0,
-        "cloud": 99,
-        "time": "2026-12-26T18:00"
+        "cloud": 71,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "涪陵区",
       "group": "主城新区",
       "current": {
-        "msl": 1034,
-        "temp": 8.8,
-        "feels": 6.4,
-        "rh": 67,
-        "wind": 5.3,
-        "dir": 24,
-        "code": 3,
+        "msl": 1034.5,
+        "temp": 8.6,
+        "feels": 6.5,
+        "rh": 70,
+        "wind": 3.8,
+        "dir": 25,
+        "code": 2,
         "precip": 0,
-        "cloud": 98,
-        "time": "2026-12-26T18:00"
+        "cloud": 57,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "长寿区",
       "group": "主城新区",
       "current": {
-        "msl": 1033.9,
-        "temp": 8.1,
-        "feels": 5.6,
-        "rh": 70,
-        "wind": 6.4,
-        "dir": 47,
-        "code": 3,
+        "msl": 1034.4,
+        "temp": 7.9,
+        "feels": 5.2,
+        "rh": 74,
+        "wind": 7.9,
+        "dir": 30,
+        "code": 2,
         "precip": 0,
-        "cloud": 99,
-        "time": "2026-12-26T18:00"
+        "cloud": 59,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "江津区",
       "group": "主城新区",
       "current": {
-        "msl": 1032.8,
-        "temp": 10.3,
-        "feels": 8.1,
-        "rh": 58,
-        "wind": 3.7,
-        "dir": 145,
-        "code": 2,
+        "msl": 1033.5,
+        "temp": 9.7,
+        "feels": 8,
+        "rh": 64,
+        "wind": 1.4,
+        "dir": 113,
+        "code": 1,
         "precip": 0,
-        "cloud": 50,
-        "time": "2026-12-26T18:00"
+        "cloud": 22,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "合川区",
       "group": "主城新区",
       "current": {
-        "msl": 1033.1,
-        "temp": 9.2,
-        "feels": 6.7,
-        "rh": 51,
-        "wind": 1.9,
-        "dir": 304,
+        "msl": 1033.7,
+        "temp": 8,
+        "feels": 5.5,
+        "rh": 55,
+        "wind": 2,
+        "dir": 333,
         "code": 0,
         "precip": 0,
-        "cloud": 9,
-        "time": "2026-12-26T18:00"
+        "cloud": 14,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "永川区",
       "group": "主城新区",
       "current": {
-        "msl": 1032.8,
-        "temp": 9.4,
-        "feels": 6.9,
-        "rh": 57,
-        "wind": 4.1,
-        "dir": 331,
+        "msl": 1033.7,
+        "temp": 8.6,
+        "feels": 5.5,
+        "rh": 55,
+        "wind": 6.7,
+        "dir": 354,
         "code": 1,
         "precip": 0,
-        "cloud": 46,
-        "time": "2026-12-26T18:00"
+        "cloud": 38,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "南川区",
       "group": "主城新区",
       "current": {
-        "msl": 1033.4,
-        "temp": 8.1,
-        "feels": 5.6,
-        "rh": 60,
-        "wind": 3.6,
-        "dir": 351,
+        "msl": 1034,
+        "temp": 7.5,
+        "feels": 4.7,
+        "rh": 61,
+        "wind": 5.6,
+        "dir": 360,
         "code": 3,
         "precip": 0,
-        "cloud": 99,
-        "time": "2026-12-26T18:00"
+        "cloud": 97,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "綦江区",
       "group": "主城新区",
       "current": {
-        "msl": 1033,
-        "temp": 10.6,
-        "feels": 8.8,
-        "rh": 58,
-        "wind": 0.5,
-        "dir": 135,
+        "msl": 1033.7,
+        "temp": 9.7,
+        "feels": 7.9,
+        "rh": 60,
+        "wind": 0.4,
+        "dir": 90,
         "code": 1,
         "precip": 0,
-        "cloud": 48,
-        "time": "2026-12-26T18:00"
+        "cloud": 37,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "大足区",
       "group": "主城新区",
       "current": {
-        "msl": 1033.3,
-        "temp": 7.6,
-        "feels": 4.2,
-        "rh": 47,
-        "wind": 6.1,
-        "dir": 14,
+        "msl": 1034,
+        "temp": 6.6,
+        "feels": 3.1,
+        "rh": 49,
+        "wind": 6.7,
+        "dir": 358,
         "code": 1,
         "precip": 0,
-        "cloud": 34,
-        "time": "2026-12-26T18:00"
+        "cloud": 28,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "璧山区",
       "group": "主城新区",
       "current": {
-        "msl": 1033.1,
-        "temp": 9.5,
-        "feels": 7.3,
-        "rh": 58,
-        "wind": 2.7,
-        "dir": 356,
+        "msl": 1033.7,
+        "temp": 8.6,
+        "feels": 6.5,
+        "rh": 61,
+        "wind": 1.9,
+        "dir": 22,
         "code": 3,
         "precip": 0,
-        "cloud": 100,
-        "time": "2026-12-26T18:00"
+        "cloud": 88,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "铜梁区",
       "group": "主城新区",
       "current": {
-        "msl": 1033.1,
-        "temp": 8.7,
-        "feels": 6.1,
-        "rh": 49,
-        "wind": 1.8,
-        "dir": 45,
-        "code": 1,
+        "msl": 1033.8,
+        "temp": 7.8,
+        "feels": 5.4,
+        "rh": 52,
+        "wind": 0.7,
+        "dir": 76,
+        "code": 2,
         "precip": 0,
-        "cloud": 29,
-        "time": "2026-12-26T18:00"
+        "cloud": 58,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "潼南区",
       "group": "主城新区",
       "current": {
-        "msl": 1033.3,
-        "temp": 8.1,
-        "feels": 5.5,
-        "rh": 55,
+        "msl": 1033.8,
+        "temp": 7.3,
+        "feels": 4.7,
+        "rh": 57,
         "wind": 3,
-        "dir": 335,
-        "code": 0,
+        "dir": 322,
+        "code": 3,
         "precip": 0,
-        "cloud": 18,
-        "time": "2026-12-26T18:00"
+        "cloud": 81,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "荣昌区",
       "group": "主城新区",
       "current": {
-        "msl": 1032.9,
-        "temp": 8.8,
-        "feels": 6.2,
-        "rh": 60,
-        "wind": 4.9,
+        "msl": 1033.8,
+        "temp": 7.5,
+        "feels": 4.6,
+        "rh": 61,
+        "wind": 5.6,
         "dir": 4,
         "code": 1,
         "precip": 0,
-        "cloud": 23,
-        "time": "2026-12-26T18:00"
+        "cloud": 31,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "万州区",
       "group": "渝东北",
       "current": {
-        "msl": 1034.2,
-        "temp": 7.5,
-        "feels": 5.3,
-        "rh": 73,
+        "msl": 1034.7,
+        "temp": 7,
+        "feels": 4.9,
+        "rh": 76,
         "wind": 3.6,
-        "dir": 240,
-        "code": 2,
+        "dir": 252,
+        "code": 0,
         "precip": 0,
-        "cloud": 50,
-        "time": "2026-12-26T18:00"
+        "cloud": 17,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "开州区",
       "group": "渝东北",
       "current": {
-        "msl": 1033.6,
+        "msl": 1034.1,
         "temp": 9,
-        "feels": 6.3,
-        "rh": 49,
-        "wind": 3,
-        "dir": 194,
-        "code": 3,
+        "feels": 6.5,
+        "rh": 53,
+        "wind": 2.7,
+        "dir": 200,
+        "code": 1,
         "precip": 0,
-        "cloud": 95,
-        "time": "2026-12-26T18:00"
+        "cloud": 43,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "梁平区",
       "group": "渝东北",
       "current": {
-        "msl": 1034.5,
-        "temp": 5.3,
-        "feels": 3.3,
-        "rh": 84,
-        "wind": 2.2,
-        "dir": 194,
+        "msl": 1035,
+        "temp": 4.9,
+        "feels": 2.9,
+        "rh": 88,
+        "wind": 2.5,
+        "dir": 180,
         "code": 3,
         "precip": 0,
-        "cloud": 91,
-        "time": "2026-12-26T18:00"
+        "cloud": 95,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "城口县",
       "group": "渝东北",
       "current": {
-        "msl": 1033.8,
-        "temp": 2.4,
-        "feels": -1.2,
-        "rh": 41,
-        "wind": 3.1,
-        "dir": 324,
+        "msl": 1034.8,
+        "temp": 1.2,
+        "feels": -2.4,
+        "rh": 47,
+        "wind": 3.5,
+        "dir": 345,
         "code": 0,
         "precip": 0,
         "cloud": 0,
-        "time": "2026-12-26T18:00"
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "丰都县",
       "group": "渝东北",
       "current": {
-        "msl": 1034.1,
-        "temp": 9.3,
+        "msl": 1034.6,
+        "temp": 9,
         "feels": 7.4,
-        "rh": 72,
-        "wind": 4,
+        "rh": 77,
+        "wind": 2.8,
         "dir": 72,
         "code": 3,
         "precip": 0,
-        "cloud": 92,
-        "time": "2026-12-26T18:00"
+        "cloud": 93,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "垫江县",
       "group": "渝东北",
       "current": {
-        "msl": 1034.7,
-        "temp": 5.5,
-        "feels": 4,
-        "rh": 96,
-        "wind": 2.4,
-        "dir": 13,
+        "msl": 1035.2,
+        "temp": 5.2,
+        "feels": 3.6,
+        "rh": 99,
+        "wind": 2.7,
+        "dir": 37,
         "code": 3,
         "precip": 0,
-        "cloud": 100,
-        "time": "2026-12-26T18:00"
+        "cloud": 84,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "忠县",
       "group": "渝东北",
       "current": {
-        "msl": 1034.3,
-        "temp": 7.8,
-        "feels": 6.6,
+        "msl": 1034.8,
+        "temp": 7.7,
+        "feels": 6.4,
         "rh": 96,
         "wind": 3.3,
         "dir": 315,
         "code": 3,
         "precip": 0,
         "cloud": 100,
-        "time": "2026-12-26T18:00"
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "云阳县",
       "group": "渝东北",
       "current": {
-        "msl": 1034,
-        "temp": 8.6,
+        "msl": 1034.5,
+        "temp": 8.3,
         "feels": 6.3,
-        "rh": 67,
-        "wind": 4.3,
-        "dir": 204,
-        "code": 3,
+        "rh": 72,
+        "wind": 3.5,
+        "dir": 192,
+        "code": 2,
         "precip": 0,
-        "cloud": 91,
-        "time": "2026-12-26T18:00"
+        "cloud": 54,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "奉节县",
       "group": "渝东北",
       "current": {
-        "msl": 1033.2,
-        "temp": 10,
+        "msl": 1033.8,
+        "temp": 9.7,
         "feels": 7,
-        "rh": 40,
-        "wind": 3.4,
-        "dir": 344,
-        "code": 2,
+        "rh": 42,
+        "wind": 1.8,
+        "dir": 354,
+        "code": 0,
         "precip": 0,
-        "cloud": 64,
-        "time": "2026-12-26T18:00"
+        "cloud": 19,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "巫山县",
       "group": "渝东北",
       "current": {
-        "msl": 1033.1,
-        "temp": 9.4,
-        "feels": 6.2,
-        "rh": 38,
-        "wind": 3.4,
-        "dir": 245,
+        "msl": 1033.8,
+        "temp": 8.7,
+        "feels": 5.9,
+        "rh": 43,
+        "wind": 1.8,
+        "dir": 233,
         "code": 0,
         "precip": 0,
-        "cloud": 4,
-        "time": "2026-12-26T18:00"
+        "cloud": 0,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "巫溪县",
       "group": "渝东北",
       "current": {
-        "msl": 1033,
-        "temp": 7.4,
-        "feels": 4.3,
-        "rh": 35,
-        "wind": 0.9,
-        "dir": 101,
+        "msl": 1033.6,
+        "temp": 6.2,
+        "feels": 3,
+        "rh": 38,
+        "wind": 1,
+        "dir": 68,
         "code": 0,
         "precip": 0,
         "cloud": 0,
-        "time": "2026-12-26T18:00"
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "黔江区",
       "group": "渝东南",
       "current": {
-        "msl": 1035.4,
-        "temp": 5.3,
-        "feels": 2.4,
-        "rh": 58,
-        "wind": 2.5,
-        "dir": 266,
+        "msl": 1036,
+        "temp": 4.8,
+        "feels": 2.1,
+        "rh": 61,
+        "wind": 1.9,
+        "dir": 292,
         "code": 2,
         "precip": 0,
-        "cloud": 58,
-        "time": "2026-12-26T18:00"
+        "cloud": 65,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "武隆区",
       "group": "渝东南",
       "current": {
-        "msl": 1035.5,
-        "temp": 7.6,
-        "feels": 5.8,
+        "msl": 1036,
+        "temp": 7.7,
+        "feels": 5.9,
         "rh": 80,
-        "wind": 3.2,
-        "dir": 19,
+        "wind": 3.4,
+        "dir": 354,
         "code": 3,
         "precip": 0,
         "cloud": 100,
-        "time": "2026-12-26T18:00"
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "石柱县",
       "group": "渝东南",
       "current": {
-        "msl": 1034.8,
-        "temp": 5.7,
-        "feels": 4.1,
-        "rh": 98,
-        "wind": 3.5,
+        "msl": 1035.3,
+        "temp": 5.5,
+        "feels": 4,
+        "rh": 99,
+        "wind": 2.8,
         "dir": 125,
-        "code": 51,
+        "code": 3,
         "precip": 0,
-        "cloud": 100,
-        "time": "2026-12-26T18:00"
+        "cloud": 98,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "秀山县",
       "group": "渝东南",
       "current": {
-        "msl": 1035.4,
-        "temp": 6.9,
-        "feels": 3.6,
-        "rh": 48,
-        "wind": 5,
-        "dir": 60,
+        "msl": 1035.9,
+        "temp": 6.4,
+        "feels": 3.1,
+        "rh": 50,
+        "wind": 4.8,
+        "dir": 70,
         "code": 3,
         "precip": 0,
-        "cloud": 84,
-        "time": "2026-12-26T18:00"
+        "cloud": 100,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "酉阳县",
       "group": "渝东南",
       "current": {
-        "msl": 1035.4,
-        "temp": 3.1,
-        "feels": -0.5,
-        "rh": 53,
-        "wind": 5.3,
-        "dir": 82,
+        "msl": 1036.1,
+        "temp": 2.2,
+        "feels": -1.5,
+        "rh": 57,
+        "wind": 5.5,
+        "dir": 67,
         "code": 1,
         "precip": 0,
-        "cloud": 40,
-        "time": "2026-12-26T18:00"
+        "cloud": 44,
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     },
     {
       "name": "彭水县",
       "group": "渝东南",
       "current": {
-        "msl": 1035.3,
-        "temp": 6.3,
-        "feels": 3.8,
-        "rh": 65,
-        "wind": 3.1,
+        "msl": 1035.9,
+        "temp": 6,
+        "feels": 3.3,
+        "rh": 68,
+        "wind": 4.9,
         "dir": 350,
         "code": 3,
         "precip": 0,
         "cloud": 100,
-        "time": "2026-12-26T18:00"
+        "time": "2026-12-26T18:45"
       },
-      "loggedAt": "2026-12-26 18:06:17"
+      "loggedAt": "2026-12-26 18:58:54"
     }
   ],
   "daily": {
@@ -7568,7 +7568,7 @@
       ]
     }
   },
-  "dailyAt": "2026-12-26 18:06:21",
+  "dailyAt": "2026-12-26 18:58:57",
   "water": [
     {
       "code": "60105400",
@@ -7587,9 +7587,9 @@
       "code": "60106980",
       "name": "三峡水库",
       "district": "其他",
-      "level": 169.8,
-      "trend": 5,
-      "time": "2026-12-26 17:00:00",
+      "level": 169.75,
+      "trend": 4,
+      "time": "2026-12-26 18:00:00",
       "kind": "备用站",
       "river": "长江干流",
       "gauge": null,
@@ -7600,9 +7600,9 @@
       "code": "60107000",
       "name": "茅坪(二)",
       "district": "其他",
-      "level": 169.8,
-      "trend": 5,
-      "time": "2026-12-26 17:00:00",
+      "level": 169.75,
+      "trend": 6,
+      "time": "2026-12-26 18:00:00",
       "kind": "备用站",
       "river": "长江",
       "gauge": null,
@@ -7730,9 +7730,9 @@
       "code": "61802700",
       "name": "丹江口水库",
       "district": "其他",
-      "level": 166.41,
+      "level": 166.4,
       "trend": 4,
-      "time": "2026-12-26 17:00:00",
+      "time": "2026-12-26 18:00:00",
       "kind": "备用站",
       "river": "汉江",
       "gauge": null,
